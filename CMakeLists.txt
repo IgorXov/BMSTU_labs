@@ -8,6 +8,7 @@ project(BMSTU_labs C)
 # Лабораторная 10
 add_executable(lab10 labs/lab10/lab10.c)
 add_executable(lab11 labs/lab11/lab11.c)
+add_executable(lab12 labs/lab12/lab12.c)
 # Лабораторная 8
 add_executable(lab8 labs/lab8/lab8.c)
 
