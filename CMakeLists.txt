@@ -2,8 +2,12 @@ cmake_minimum_required(VERSION 4.2)
 project(BMSTU_labs C)
 
 # Лабораторная 6
-add_executable(lab6 labs/lab6/lab6.c)
-
+#add_executable(lab6 labs/lab6/lab6.c
+#        labs/lab11/lab11.c
+#        labs/lab10/lab10.c)
+# Лабораторная 10
+add_executable(lab10 labs/lab10/lab10.c)
+add_executable(lab11 labs/lab11/lab11.c)
 # Лабораторная 8
 add_executable(lab8 labs/lab8/lab8.c)
 

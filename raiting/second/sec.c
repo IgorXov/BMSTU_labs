@@ -5,11 +5,6 @@ void generate_matrix(int matrix[10][10]) {
     int left = 0, right = 9;
     int n = 1;
 
-    for (int i = 0; i < 10; i++) {
-        for (int j = 0; j < 10; j++) {
-            matrix[i][j] = 0;
-        }
-    }
     while (top <= bottom && left <= right) {
         for (int j = left; j <= right; j++) {
             matrix[top][j] = n;
